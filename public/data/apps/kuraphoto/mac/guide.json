@@ -30,6 +30,10 @@
               "text": "フォルダを整理する"
             },
             {
+              "href": "#sort",
+              "text": "種類ごとに仕分ける"
+            },
+            {
               "href": "#library",
               "text": "写真ライブラリから取り込む"
             },
@@ -79,7 +83,7 @@
             "<strong>取り込み元</strong>を選ぶ（iPhone、SD カード、フォルダなど）",
             "<strong>中身</strong>を確認する（すべて取り込むか、中身を見て選ぶ）",
             "<strong>保存先</strong>のフォルダを選ぶ（前回の保存先も選べます）",
-            "<strong>フォルダの分け方</strong>を選ぶ（年 / 月、年 / 月 / 日、地名付き、撮影地ごと＝国 / 都道府県 / 市区町村）",
+            "<strong>フォルダの分け方</strong>を選ぶ（年 / 月、年 / 月 / 日、地名付き、撮影地ごと＝国 / 都道府県 / 市区町村）。「種類で分ける」で、動画・スクリーンショット・書類・人物を別のフォルダにすることもできます（第 5 項）",
             "<strong>確認</strong>して開始。「試しに確認（ドライラン）」で、実際にはコピーせずに結果だけ見ることもできます"
           ]
         },
@@ -198,8 +202,39 @@
       ]
     },
     {
+      "id": "sort",
+      "heading": "5. 種類ごとに仕分ける",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "「フォルダ分け」の手順の「種類で分ける」で、チェックした種類だけを保存先の直下の別のフォルダに入れます。その中は、選んだ分け方（年 / 月、撮影地ごとなど）で分けます。何もチェックしなければ、今までどおりです。"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>動画</strong>：「動画」フォルダへ。Live Photos の動画は写真と一緒にします。",
+            "<strong>スクリーンショット</strong>：スクリーンショット・画面収録を「スクリーンショット」フォルダへ。",
+            "<strong>書類</strong>（Pro）：レシート・資料・メモなどを写した写真を「書類」フォルダへ。迷うものは書類にしません。",
+            "<strong>人物</strong>（Pro）：人が写っている写真を「人物」、それ以外を「人物以外」へ。誰が写っているかは調べません。"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "例（すべてにチェック、年 / 月）：人物 › 2026 › 2026-10、人物以外 › 2026 › 2026-10、動画 › …、スクリーンショット › …、書類 › …"
+        },
+        {
+          "t": "point",
+          "text": "ホームの「過去の写真をまとめて仕分ける」から始めると、動画とスクリーンショットにチェックが入った状態で「フォルダを整理する」が始まります。「このフォルダ内で整理」を選べば、あとから「元に戻す」で整理前に戻せます。"
+        },
+        {
+          "t": "note",
+          "text": "1 つのファイルが入るのは 1 つの種類だけです（動画 → スクリーンショット → 書類 → 人物の順）。スクリーンショットと書類には撮影地がないため、「撮影地ごと」を選んでいても年 / 月で分けます。書類と人物は写真の中身を見て判定します。判定はすべてこの Mac の中で行い、外部には送りません。初めての写真は判定に時間がかかりますが、2 回目からは前の結果を使います。"
+        }
+      ]
+    },
+    {
       "id": "library",
-      "heading": "5. 写真ライブラリから取り込む",
+      "heading": "6. 写真ライブラリから取り込む",
       "blocks": [
         {
           "t": "p",
@@ -217,7 +252,7 @@
     },
     {
       "id": "duplicates",
-      "heading": "6. 重複チェック",
+      "heading": "7. 重複チェック",
       "blocks": [
         {
           "t": "p",
@@ -237,7 +272,7 @@
     },
     {
       "id": "missing",
-      "heading": "7. 取り込み漏れチェック",
+      "heading": "8. 取り込み漏れチェック",
       "blocks": [
         {
           "t": "p",
@@ -265,7 +300,7 @@
     },
     {
       "id": "icloud",
-      "heading": "8. iCloud 写真を使っている方へ",
+      "heading": "9. iCloud 写真を使っている方へ",
       "blocks": [
         {
           "t": "warn",
@@ -283,7 +318,7 @@
     },
     {
       "id": "pro",
-      "heading": "9. 無料版と Pro",
+      "heading": "10. 無料版と Pro",
       "blocks": [
         {
           "t": "p",
@@ -293,7 +328,7 @@
           "t": "ul",
           "items": [
             "<strong>無料版</strong>：取り込み・整理は、すべての作業の合計で 1 日 100 件まで。今日の残りを超えるときは「今日の残り N 件だけ取り込む」を選べます。翌日に同じ操作をすると、続きから取り込めます。",
-            "<strong>Pro</strong>：件数無制限、重複の結合・削除、レポートの保存（PDF・CSV）、「残りを取り込む」。"
+            "<strong>Pro</strong>：件数無制限、人物・書類の仕分け、重複の結合・削除、レポートの保存（PDF・CSV）、「残りを取り込む」。"
           ]
         },
         {
@@ -304,7 +339,7 @@
     },
     {
       "id": "settings",
-      "heading": "10. 設定",
+      "heading": "11. 設定",
       "blocks": [
         {
           "t": "ul",
@@ -317,7 +352,7 @@
     },
     {
       "id": "safety",
-      "heading": "11. 安全のしくみ",
+      "heading": "12. 安全のしくみ",
       "blocks": [
         {
           "t": "ul",
@@ -335,7 +370,7 @@
     },
     {
       "id": "trouble",
-      "heading": "12. 困ったときは",
+      "heading": "13. 困ったときは",
       "blocks": [
         {
           "t": "h3",
@@ -430,6 +465,10 @@
               "text": "Organize folders"
             },
             {
+              "href": "#sort",
+              "text": "Sort by type"
+            },
+            {
               "href": "#library",
               "text": "Import from Photos Library"
             },
@@ -479,7 +518,7 @@
             "Choose the <strong>source</strong> (iPhone, SD card, folder, and so on)",
             "Review the <strong>contents</strong> (import everything, or browse and choose)",
             "Choose the <strong>destination</strong> folder (you can also pick the last one you used)",
-            "Choose the <strong>folder layout</strong> (Year / Month, Year / Month / Day, with place names, or by place = Country / State / City)",
+            "Choose the <strong>folder layout</strong> (Year / Month, Year / Month / Day, with place names, or by place = Country / State / City). “Sort by type” can also put videos, screenshots, documents and people into their own folders (section 5)",
             "<strong>Review</strong> and start. With “Trial Run (Dry Run)”, you can see the result without copying anything"
           ]
         },
@@ -598,8 +637,39 @@
       ]
     },
     {
+      "id": "sort",
+      "heading": "5. Sort by type",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In the “Folder Layout” step, “Sort by type” puts only the checked types into their own folders directly in the destination. Inside each, files are sorted the way you chose (Year / Month, By Place, and so on). If nothing is checked, nothing changes."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Videos</strong>: into a “Videos” folder. Live Photos videos stay with their photo.",
+            "<strong>Screenshots</strong>: screenshots and screen recordings into a “Screenshots” folder.",
+            "<strong>Documents</strong> (Pro): photos of receipts, papers and notes into a “Documents” folder. Unclear photos are not treated as documents.",
+            "<strong>People</strong> (Pro): photos with people into “People”, the rest into “Without People”. It does not identify who is in them."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Example (everything checked, Year / Month): People › 2026 › 2026-10, Without People › 2026 › 2026-10, Videos › …, Screenshots › …, Documents › …"
+        },
+        {
+          "t": "point",
+          "text": "“Sort past photos all at once” on the Home screen starts “Organize Folders” with Videos and Screenshots already checked. Choose “Organize Within This Folder” and you can put everything back later with “Undo”."
+        },
+        {
+          "t": "note",
+          "text": "Each file goes into one type only (in the order videos → screenshots → documents → people). Screenshots and documents have no location, so they are sorted by year / month even with By Place. Documents and people are judged by looking at each photo, entirely on your Mac — nothing is sent anywhere. New photos take a while to analyze; later runs reuse earlier results."
+        }
+      ]
+    },
+    {
       "id": "library",
-      "heading": "5. Import from Photos Library",
+      "heading": "6. Import from Photos Library",
       "blocks": [
         {
           "t": "p",
@@ -617,7 +687,7 @@
     },
     {
       "id": "duplicates",
-      "heading": "6. Duplicate Check",
+      "heading": "7. Duplicate Check",
       "blocks": [
         {
           "t": "p",
@@ -637,7 +707,7 @@
     },
     {
       "id": "missing",
-      "heading": "7. Missing Files Check",
+      "heading": "8. Missing Files Check",
       "blocks": [
         {
           "t": "p",
@@ -665,7 +735,7 @@
     },
     {
       "id": "icloud",
-      "heading": "8. If you use iCloud Photos",
+      "heading": "9. If you use iCloud Photos",
       "blocks": [
         {
           "t": "warn",
@@ -683,7 +753,7 @@
     },
     {
       "id": "pro",
-      "heading": "9. Free and Pro",
+      "heading": "10. Free and Pro",
       "blocks": [
         {
           "t": "p",
@@ -693,7 +763,7 @@
           "t": "ul",
           "items": [
             "<strong>Free</strong>: importing and organizing are limited to 100 items per day in total. If there are more than today’s remaining allowance, you can choose “Import Only Today’s Remaining N”. Repeat the same action the next day to continue.",
-            "<strong>Pro</strong>: unlimited importing, merging and deleting duplicates, saving reports (PDF, CSV), and “Import Remaining”."
+            "<strong>Pro</strong>: unlimited importing, sorting people and documents, merging and deleting duplicates, saving reports (PDF, CSV), and “Import Remaining”."
           ]
         },
         {
@@ -704,7 +774,7 @@
     },
     {
       "id": "settings",
-      "heading": "10. Settings",
+      "heading": "11. Settings",
       "blocks": [
         {
           "t": "ul",
@@ -717,7 +787,7 @@
     },
     {
       "id": "safety",
-      "heading": "11. How KuraPhoto keeps your files safe",
+      "heading": "12. How KuraPhoto keeps your files safe",
       "blocks": [
         {
           "t": "ul",
@@ -735,7 +805,7 @@
     },
     {
       "id": "trouble",
-      "heading": "12. Troubleshooting",
+      "heading": "13. Troubleshooting",
       "blocks": [
         {
           "t": "h3",
@@ -830,6 +900,10 @@
               "text": "Ordner ordnen"
             },
             {
+              "href": "#sort",
+              "text": "Nach Art sortieren"
+            },
+            {
               "href": "#library",
               "text": "Aus Fotos-Mediathek importieren"
             },
@@ -879,7 +953,7 @@
             "<strong>Quelle</strong> wählen (iPhone, SD-Karte, Ordner usw.)",
             "<strong>Inhalt</strong> prüfen (alles importieren oder ansehen und auswählen)",
             "<strong>Zielordner</strong> wählen (auch das zuletzt verwendete Ziel ist möglich)",
-            "<strong>Ordnerstruktur</strong> wählen (Jahr / Monat, Jahr / Monat / Tag, mit Ortsnamen oder nach Aufnahmeort = Land / Region / Stadt)",
+            "<strong>Ordnerstruktur</strong> wählen (Jahr / Monat, Jahr / Monat / Tag, mit Ortsnamen oder nach Aufnahmeort = Land / Region / Stadt). Mit „Nach Art sortieren“ kommen Videos, Bildschirmfotos, Dokumente und Personen auch in eigene Ordner (Abschnitt 5)",
             "<strong>Prüfen</strong> und starten. Mit dem „Probelauf“ sehen Sie das Ergebnis, ohne etwas zu kopieren"
           ]
         },
@@ -998,8 +1072,39 @@
       ]
     },
     {
+      "id": "sort",
+      "heading": "5. Nach Art sortieren",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Im Schritt „Ordnerstruktur“ legt „Nach Art sortieren“ nur die angehakten Arten in eigene Ordner direkt im Zielordner. Darin wird wie gewählt sortiert (Jahr / Monat, nach Aufnahmeort usw.). Ohne Häkchen bleibt alles wie bisher."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Videos</strong>: in den Ordner „Videos“. Videos von Live Photos bleiben beim Foto.",
+            "<strong>Bildschirmfotos</strong>: Bildschirmfotos und Bildschirmaufnahmen in den Ordner „Bildschirmfotos“.",
+            "<strong>Dokumente</strong> (Pro): Fotos von Belegen, Unterlagen und Notizen in den Ordner „Dokumente“. Unklare Fotos gelten nicht als Dokumente.",
+            "<strong>Personen</strong> (Pro): Fotos mit Personen in „Personen“, der Rest in „Ohne Personen“. Es wird nicht erkannt, wer zu sehen ist."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Beispiel (alles angehakt, Jahr / Monat): Personen › 2026 › 2026-10, Ohne Personen › 2026 › 2026-10, Videos › …, Bildschirmfotos › …, Dokumente › …"
+        },
+        {
+          "t": "point",
+          "text": "„Alte Fotos auf einmal sortieren“ auf der Startseite startet „Ordner ordnen“ mit bereits angehakten Videos und Bildschirmfotos. Mit „In diesem Ordner ordnen“ lässt sich später alles mit „Widerrufen“ zurücksetzen."
+        },
+        {
+          "t": "note",
+          "text": "Jede Datei kommt nur in eine Art (Reihenfolge: Videos → Bildschirmfotos → Dokumente → Personen). Bildschirmfotos und Dokumente haben keinen Ort und werden auch bei „Nach Aufnahmeort“ nach Jahr / Monat sortiert. Dokumente und Personen werden am Bildinhalt erkannt – nur auf Ihrem Mac, nichts wird gesendet. Neue Fotos brauchen etwas Zeit; spätere Durchläufe nutzen frühere Ergebnisse."
+        }
+      ]
+    },
+    {
       "id": "library",
-      "heading": "5. Aus Fotos-Mediathek importieren",
+      "heading": "6. Aus Fotos-Mediathek importieren",
       "blocks": [
         {
           "t": "p",
@@ -1017,7 +1122,7 @@
     },
     {
       "id": "duplicates",
-      "heading": "6. Duplikatprüfung",
+      "heading": "7. Duplikatprüfung",
       "blocks": [
         {
           "t": "p",
@@ -1037,7 +1142,7 @@
     },
     {
       "id": "missing",
-      "heading": "7. Vollständigkeitsprüfung",
+      "heading": "8. Vollständigkeitsprüfung",
       "blocks": [
         {
           "t": "p",
@@ -1065,7 +1170,7 @@
     },
     {
       "id": "icloud",
-      "heading": "8. Wenn Sie iCloud-Fotos nutzen",
+      "heading": "9. Wenn Sie iCloud-Fotos nutzen",
       "blocks": [
         {
           "t": "warn",
@@ -1083,7 +1188,7 @@
     },
     {
       "id": "pro",
-      "heading": "9. Kostenlos und Pro",
+      "heading": "10. Kostenlos und Pro",
       "blocks": [
         {
           "t": "p",
@@ -1093,7 +1198,7 @@
           "t": "ul",
           "items": [
             "<strong>Kostenlos</strong>: Importieren und Ordnen insgesamt bis zu 100 Dateien pro Tag. Sind es mehr als heute noch übrig, können Sie „Nur die heute verbleibenden N importieren“ wählen. Wiederholen Sie am nächsten Tag denselben Vorgang, um weiter zu importieren.",
-            "<strong>Pro</strong>: unbegrenzter Import, Zusammenführen und Löschen von Duplikaten, Berichte sichern (PDF, CSV) und „Rest importieren“."
+            "<strong>Pro</strong>: unbegrenzter Import, Sortieren nach Personen und Dokumenten, Zusammenführen und Löschen von Duplikaten, Berichte sichern (PDF, CSV) und „Rest importieren“."
           ]
         },
         {
@@ -1104,7 +1209,7 @@
     },
     {
       "id": "settings",
-      "heading": "10. Einstellungen",
+      "heading": "11. Einstellungen",
       "blocks": [
         {
           "t": "ul",
@@ -1117,7 +1222,7 @@
     },
     {
       "id": "safety",
-      "heading": "11. So schützt KuraPhoto Ihre Dateien",
+      "heading": "12. So schützt KuraPhoto Ihre Dateien",
       "blocks": [
         {
           "t": "ul",
@@ -1135,7 +1240,7 @@
     },
     {
       "id": "trouble",
-      "heading": "12. Problemlösung",
+      "heading": "13. Problemlösung",
       "blocks": [
         {
           "t": "h3",
@@ -1230,6 +1335,10 @@
               "text": "Organiser des dossiers"
             },
             {
+              "href": "#sort",
+              "text": "Trier par type"
+            },
+            {
               "href": "#library",
               "text": "Importer depuis la photothèque"
             },
@@ -1279,7 +1388,7 @@
             "Choisissez la <strong>source</strong> (iPhone, carte SD, dossier, etc.)",
             "Vérifiez le <strong>contenu</strong> (tout importer, ou parcourir et choisir)",
             "Choisissez le dossier de <strong>destination</strong> (vous pouvez aussi reprendre le dernier utilisé)",
-            "Choisissez l’<strong>organisation des dossiers</strong> (Année / Mois, Année / Mois / Jour, avec noms de lieux ou par lieu = Pays / Région / Ville)",
+            "Choisissez l’<strong>organisation des dossiers</strong> (Année / Mois, Année / Mois / Jour, avec noms de lieux ou par lieu = Pays / Région / Ville). « Trier par type » peut aussi placer vidéos, captures d’écran, documents et personnes dans leurs propres dossiers (section 5)",
             "<strong>Vérifiez</strong> et lancez. Avec « Essai (simulation) », vous voyez le résultat sans rien copier"
           ]
         },
@@ -1398,8 +1507,39 @@
       ]
     },
     {
+      "id": "sort",
+      "heading": "5. Trier par type",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "À l’étape « Organisation des dossiers », « Trier par type » place uniquement les types cochés dans leurs propres dossiers, directement dans la destination. À l’intérieur, le tri suit votre choix (année / mois, par lieu, etc.). Sans coche, rien ne change."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Vidéos</strong> : dans un dossier « Vidéos ». Les vidéos des Live Photos restent avec leur photo.",
+            "<strong>Captures d’écran</strong> : captures et enregistrements d’écran dans un dossier « Captures d’écran ».",
+            "<strong>Documents</strong> (Pro) : photos de reçus, papiers et notes dans un dossier « Documents ». Les photos incertaines ne sont pas traitées comme documents.",
+            "<strong>Personnes</strong> (Pro) : photos avec des personnes dans « Personnes », les autres dans « Sans personnes ». Personne n’est identifié."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Exemple (tout coché, année / mois) : Personnes › 2026 › 2026-10, Sans personnes › 2026 › 2026-10, Vidéos › …, Captures d’écran › …, Documents › …"
+        },
+        {
+          "t": "point",
+          "text": "« Trier d’un coup les anciennes photos » sur l’accueil lance « Organiser des dossiers » avec Vidéos et Captures d’écran déjà cochés. Avec « Organiser dans ce dossier », vous pouvez tout remettre en place plus tard avec « Annuler »."
+        },
+        {
+          "t": "note",
+          "text": "Chaque fichier ne va que dans un seul type (ordre : vidéos → captures d’écran → documents → personnes). Les captures d’écran et documents n’ont pas de lieu : ils sont triés par année / mois même avec « Par lieu ». Documents et personnes sont reconnus d’après le contenu des photos, uniquement sur votre Mac : rien n’est envoyé. L’analyse des nouvelles photos prend du temps ; les passages suivants réutilisent les résultats."
+        }
+      ]
+    },
+    {
       "id": "library",
-      "heading": "5. Importer depuis la photothèque",
+      "heading": "6. Importer depuis la photothèque",
       "blocks": [
         {
           "t": "p",
@@ -1417,7 +1557,7 @@
     },
     {
       "id": "duplicates",
-      "heading": "6. Vérification des doublons",
+      "heading": "7. Vérification des doublons",
       "blocks": [
         {
           "t": "p",
@@ -1437,7 +1577,7 @@
     },
     {
       "id": "missing",
-      "heading": "7. Vérification des fichiers manquants",
+      "heading": "8. Vérification des fichiers manquants",
       "blocks": [
         {
           "t": "p",
@@ -1465,7 +1605,7 @@
     },
     {
       "id": "icloud",
-      "heading": "8. Si vous utilisez Photos iCloud",
+      "heading": "9. Si vous utilisez Photos iCloud",
       "blocks": [
         {
           "t": "warn",
@@ -1483,7 +1623,7 @@
     },
     {
       "id": "pro",
-      "heading": "9. Gratuit et Pro",
+      "heading": "10. Gratuit et Pro",
       "blocks": [
         {
           "t": "p",
@@ -1493,7 +1633,7 @@
           "t": "ul",
           "items": [
             "<strong>Gratuit</strong> : importation et organisation limitées à 100 éléments par jour au total. S’il y en a plus que le solde du jour, vous pouvez choisir « Importer seulement les N restants aujourd’hui ». Refaites la même action le lendemain pour continuer.",
-            "<strong>Pro</strong> : importation illimitée, fusion et suppression des doublons, enregistrement des rapports (PDF, CSV) et « Importer le reste »."
+            "<strong>Pro</strong> : importation illimitée, tri des personnes et documents, fusion et suppression des doublons, enregistrement des rapports (PDF, CSV) et « Importer le reste »."
           ]
         },
         {
@@ -1504,7 +1644,7 @@
     },
     {
       "id": "settings",
-      "heading": "10. Réglages",
+      "heading": "11. Réglages",
       "blocks": [
         {
           "t": "ul",
@@ -1517,7 +1657,7 @@
     },
     {
       "id": "safety",
-      "heading": "11. Comment KuraPhoto protège vos fichiers",
+      "heading": "12. Comment KuraPhoto protège vos fichiers",
       "blocks": [
         {
           "t": "ul",
@@ -1535,7 +1675,7 @@
     },
     {
       "id": "trouble",
-      "heading": "12. Résolution des problèmes",
+      "heading": "13. Résolution des problèmes",
       "blocks": [
         {
           "t": "h3",
@@ -1630,6 +1770,10 @@
               "text": "폴더 정리"
             },
             {
+              "href": "#sort",
+              "text": "종류별로 분류하기"
+            },
+            {
               "href": "#library",
               "text": "사진 보관함에서 가져오기"
             },
@@ -1679,7 +1823,7 @@
             "<strong>가져올 위치</strong>를 선택합니다(iPhone, SD 카드, 폴더 등)",
             "<strong>내용</strong>을 확인합니다(모두 가져오거나, 내용을 보고 선택)",
             "<strong>저장 위치</strong> 폴더를 선택합니다(지난 저장 위치도 선택 가능)",
-            "<strong>폴더 나누는 방법</strong>을 선택합니다(연 / 월, 연 / 월 / 일, 지명 포함, 촬영지별 = 국가 / 시도 / 시군구)",
+            "<strong>폴더 나누는 방법</strong>을 선택합니다(연 / 월, 연 / 월 / 일, 지명 포함, 촬영지별 = 국가 / 시도 / 시군구). ‘종류별로 나누기’로 동영상·스크린샷·서류·인물을 별도 폴더로 나눌 수도 있습니다(5항)",
             "<strong>확인</strong>하고 시작합니다. ‘시험 확인(드라이런)’으로 실제로 복사하지 않고 결과만 볼 수도 있습니다"
           ]
         },
@@ -1798,8 +1942,39 @@
       ]
     },
     {
+      "id": "sort",
+      "heading": "5. 종류별로 분류하기",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "‘폴더 나누기’ 단계의 ‘종류별로 나누기’에서 체크한 종류만 저장 위치 바로 아래의 별도 폴더에 넣습니다. 그 안은 고른 방식(연 / 월, 촬영지별 등)으로 나눕니다. 아무것도 체크하지 않으면 지금과 같습니다."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>동영상</strong>: ‘동영상’ 폴더로. Live Photos의 동영상은 사진과 함께 둡니다.",
+            "<strong>스크린샷</strong>: 스크린샷·화면 기록을 ‘스크린샷’ 폴더로.",
+            "<strong>서류</strong>(Pro): 영수증·자료·메모 등을 찍은 사진을 ‘서류’ 폴더로. 애매한 사진은 서류로 보지 않습니다.",
+            "<strong>인물</strong>(Pro): 사람이 찍힌 사진은 ‘인물’, 그 외는 ‘인물 외’로. 누가 찍혔는지는 확인하지 않습니다."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "예(모두 체크, 연 / 월): 인물 › 2026 › 2026-10, 인물 외 › 2026 › 2026-10, 동영상 › …, 스크린샷 › …, 서류 › …"
+        },
+        {
+          "t": "point",
+          "text": "홈의 ‘지난 사진 한꺼번에 분류하기’로 시작하면 동영상과 스크린샷이 체크된 상태로 ‘폴더 정리’가 시작됩니다. ‘이 폴더 안에서 정리’를 고르면 나중에 ‘되돌리기’로 정리 전으로 되돌릴 수 있습니다."
+        },
+        {
+          "t": "note",
+          "text": "하나의 파일은 한 종류에만 들어갑니다(동영상 → 스크린샷 → 서류 → 인물 순). 스크린샷과 서류에는 촬영지가 없으므로 ‘촬영지별’을 골라도 연 / 월로 나눕니다. 서류와 인물은 사진 내용을 보고 판정합니다. 판정은 모두 이 Mac 안에서 하며 외부로 보내지 않습니다. 처음 보는 사진은 판정에 시간이 걸리지만, 두 번째부터는 이전 결과를 사용합니다."
+        }
+      ]
+    },
+    {
       "id": "library",
-      "heading": "5. 사진 보관함에서 가져오기",
+      "heading": "6. 사진 보관함에서 가져오기",
       "blocks": [
         {
           "t": "p",
@@ -1817,7 +1992,7 @@
     },
     {
       "id": "duplicates",
-      "heading": "6. 중복 확인",
+      "heading": "7. 중복 확인",
       "blocks": [
         {
           "t": "p",
@@ -1837,7 +2012,7 @@
     },
     {
       "id": "missing",
-      "heading": "7. 누락 확인",
+      "heading": "8. 누락 확인",
       "blocks": [
         {
           "t": "p",
@@ -1865,7 +2040,7 @@
     },
     {
       "id": "icloud",
-      "heading": "8. iCloud 사진을 사용하는 분께",
+      "heading": "9. iCloud 사진을 사용하는 분께",
       "blocks": [
         {
           "t": "warn",
@@ -1883,7 +2058,7 @@
     },
     {
       "id": "pro",
-      "heading": "9. 무료 버전과 Pro",
+      "heading": "10. 무료 버전과 Pro",
       "blocks": [
         {
           "t": "p",
@@ -1893,7 +2068,7 @@
           "t": "ul",
           "items": [
             "<strong>무료 버전</strong>: 가져오기·정리는 모든 작업을 합쳐 하루 100개까지. 오늘 남은 개수를 넘으면 ‘오늘 남은 N개만 가져오기’를 선택할 수 있습니다. 다음 날 같은 작업을 하면 이어서 가져올 수 있습니다.",
-            "<strong>Pro</strong>: 개수 무제한, 중복 병합·삭제, 보고서 저장(PDF·CSV), ‘나머지 가져오기’."
+            "<strong>Pro</strong>: 개수 무제한, 인물·서류 분류, 중복 병합·삭제, 보고서 저장(PDF·CSV), ‘나머지 가져오기’."
           ]
         },
         {
@@ -1904,7 +2079,7 @@
     },
     {
       "id": "settings",
-      "heading": "10. 설정",
+      "heading": "11. 설정",
       "blocks": [
         {
           "t": "ul",
@@ -1917,7 +2092,7 @@
     },
     {
       "id": "safety",
-      "heading": "11. 안전 장치",
+      "heading": "12. 안전 장치",
       "blocks": [
         {
           "t": "ul",
@@ -1935,7 +2110,7 @@
     },
     {
       "id": "trouble",
-      "heading": "12. 문제 해결",
+      "heading": "13. 문제 해결",
       "blocks": [
         {
           "t": "h3",
@@ -2030,6 +2205,10 @@
               "text": "整理文件夹"
             },
             {
+              "href": "#sort",
+              "text": "按类型分类"
+            },
+            {
               "href": "#library",
               "text": "从照片图库导入"
             },
@@ -2079,7 +2258,7 @@
             "选择<strong>来源</strong>（iPhone、SD 卡、文件夹等）",
             "确认<strong>内容</strong>（全部导入，或查看内容后选择）",
             "选择<strong>保存位置</strong>文件夹（也可选择上次的保存位置）",
-            "选择<strong>文件夹的划分方式</strong>（年 / 月、年 / 月 / 日、含地名、按拍摄地＝国家 / 省 / 市）",
+            "选择<strong>文件夹的划分方式</strong>（年 / 月、年 / 月 / 日、含地名、按拍摄地＝国家 / 省 / 市）。也可以用“按类型分类”把视频、截屏、文档和人物分到单独的文件夹（第 5 节）",
             "<strong>确认</strong>后开始。使用“试运行”，可以不实际复制、仅查看结果"
           ]
         },
@@ -2198,8 +2377,39 @@
       ]
     },
     {
+      "id": "sort",
+      "heading": "5. 按类型分类",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "在“文件夹划分”步骤的“按类型分类”中，只有勾选的类型会放入保存位置下的单独文件夹，文件夹内再按您选择的方式（年 / 月、按拍摄地等）划分。不勾选则与以前相同。"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>视频</strong>：放入“视频”文件夹。Live Photos 的视频与照片放在一起。",
+            "<strong>截屏</strong>：截屏和屏幕录制放入“截屏”文件夹。",
+            "<strong>文档</strong>（Pro）：收据、资料、便条等照片放入“文档”文件夹。不确定的照片不会归为文档。",
+            "<strong>人物</strong>（Pro）：有人的照片放入“人物”，其余放入“无人物”。不会识别是谁。"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "示例（全部勾选，年 / 月）：人物 › 2026 › 2026-10、无人物 › 2026 › 2026-10、视频 › …、截屏 › …、文档 › …"
+        },
+        {
+          "t": "point",
+          "text": "从主页的“一次分类过去的照片”开始，会在已勾选视频和截屏的状态下开始“整理文件夹”。选择“在此文件夹内整理”后，之后可以用“撤销”恢复到整理前。"
+        },
+        {
+          "t": "note",
+          "text": "一个文件只会放入一种类型（顺序：视频 → 截屏 → 文档 → 人物）。截屏和文档没有拍摄地，因此即使选择“按拍摄地”也按年 / 月划分。文档和人物根据照片内容判断，全部在这台 Mac 上完成，不会发送到外部。首次判断需要一些时间，第二次起会使用之前的结果。"
+        }
+      ]
+    },
+    {
       "id": "library",
-      "heading": "5. 从照片图库导入",
+      "heading": "6. 从照片图库导入",
       "blocks": [
         {
           "t": "p",
@@ -2217,7 +2427,7 @@
     },
     {
       "id": "duplicates",
-      "heading": "6. 重复检查",
+      "heading": "7. 重复检查",
       "blocks": [
         {
           "t": "p",
@@ -2237,7 +2447,7 @@
     },
     {
       "id": "missing",
-      "heading": "7. 遗漏检查",
+      "heading": "8. 遗漏检查",
       "blocks": [
         {
           "t": "p",
@@ -2265,7 +2475,7 @@
     },
     {
       "id": "icloud",
-      "heading": "8. 使用 iCloud 照片的用户请注意",
+      "heading": "9. 使用 iCloud 照片的用户请注意",
       "blocks": [
         {
           "t": "warn",
@@ -2283,7 +2493,7 @@
     },
     {
       "id": "pro",
-      "heading": "9. 免费版与 Pro",
+      "heading": "10. 免费版与 Pro",
       "blocks": [
         {
           "t": "p",
@@ -2293,7 +2503,7 @@
           "t": "ul",
           "items": [
             "<strong>免费版</strong>：导入与整理所有操作合计每天最多 100 个。超过今天的剩余数量时，可选择“仅导入今天剩余的 N 个”。第二天重复相同操作即可继续导入。",
-            "<strong>Pro</strong>：无限制导入，合并与删除重复项，保存报告（PDF、CSV），“导入剩余部分”。"
+            "<strong>Pro</strong>：无限制导入，合并与删除重复项，保存报告（PDF、人物与文档分类、CSV），“导入剩余部分”。"
           ]
         },
         {
@@ -2304,7 +2514,7 @@
     },
     {
       "id": "settings",
-      "heading": "10. 设置",
+      "heading": "11. 设置",
       "blocks": [
         {
           "t": "ul",
@@ -2317,7 +2527,7 @@
     },
     {
       "id": "safety",
-      "heading": "11. 安全机制",
+      "heading": "12. 安全机制",
       "blocks": [
         {
           "t": "ul",
@@ -2335,7 +2545,7 @@
     },
     {
       "id": "trouble",
-      "heading": "12. 疑难解答",
+      "heading": "13. 疑难解答",
       "blocks": [
         {
           "t": "h3",
@@ -2430,6 +2640,10 @@
               "text": "整理資料夾"
             },
             {
+              "href": "#sort",
+              "text": "依類型分類"
+            },
+            {
               "href": "#library",
               "text": "從照片圖庫匯入"
             },
@@ -2479,7 +2693,7 @@
             "選擇<strong>來源</strong>（iPhone、SD 卡、資料夾等）",
             "確認<strong>內容</strong>（全部匯入，或查看內容後選擇）",
             "選擇<strong>儲存位置</strong>資料夾（也可選擇上次的儲存位置）",
-            "選擇<strong>資料夾的劃分方式</strong>（年 / 月、年 / 月 / 日、含地名、依拍攝地＝國家 / 省縣 / 市區）",
+            "選擇<strong>資料夾的劃分方式</strong>（年 / 月、年 / 月 / 日、含地名、依拍攝地＝國家 / 省縣 / 市區）。也可以用「依類型分類」把影片、截圖、文件和人物分到單獨的資料夾（第 5 節）",
             "<strong>確認</strong>後開始。使用「試行」，可以不實際拷貝、僅查看結果"
           ]
         },
@@ -2598,8 +2812,39 @@
       ]
     },
     {
+      "id": "sort",
+      "heading": "5. 依類型分類",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "在「資料夾劃分」步驟的「依類型分類」中，只有勾選的類型會放入儲存位置下的單獨資料夾，資料夾內再依您選擇的方式（年 / 月、依拍攝地等）劃分。不勾選則與以前相同。"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>影片</strong>：放入「影片」資料夾。Live Photos 的影片與照片放在一起。",
+            "<strong>截圖</strong>：截圖和螢幕錄製放入「截圖」資料夾。",
+            "<strong>文件</strong>（Pro）：收據、資料、便條等照片放入「文件」資料夾。不確定的照片不會歸為文件。",
+            "<strong>人物</strong>（Pro）：有人的照片放入「人物」，其餘放入「無人物」。不會辨識是誰。"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "範例（全部勾選，年 / 月）：人物 › 2026 › 2026-10、無人物 › 2026 › 2026-10、影片 › …、截圖 › …、文件 › …"
+        },
+        {
+          "t": "point",
+          "text": "從主頁的「一次分類過去的照片」開始，會在已勾選影片和截圖的狀態下開始「整理資料夾」。選擇「在此資料夾內整理」後，之後可以用「還原」回到整理前。"
+        },
+        {
+          "t": "note",
+          "text": "一個檔案只會放入一種類型（順序：影片 → 截圖 → 文件 → 人物）。截圖和文件沒有拍攝地，因此即使選擇「依拍攝地」也依年 / 月劃分。文件和人物依照片內容判斷，全部在這台 Mac 上完成，不會傳送到外部。首次判斷需要一些時間，第二次起會使用之前的結果。"
+        }
+      ]
+    },
+    {
       "id": "library",
-      "heading": "5. 從照片圖庫匯入",
+      "heading": "6. 從照片圖庫匯入",
       "blocks": [
         {
           "t": "p",
@@ -2617,7 +2862,7 @@
     },
     {
       "id": "duplicates",
-      "heading": "6. 重複檢查",
+      "heading": "7. 重複檢查",
       "blocks": [
         {
           "t": "p",
@@ -2637,7 +2882,7 @@
     },
     {
       "id": "missing",
-      "heading": "7. 遺漏檢查",
+      "heading": "8. 遺漏檢查",
       "blocks": [
         {
           "t": "p",
@@ -2665,7 +2910,7 @@
     },
     {
       "id": "icloud",
-      "heading": "8. 使用 iCloud 照片的使用者請注意",
+      "heading": "9. 使用 iCloud 照片的使用者請注意",
       "blocks": [
         {
           "t": "warn",
@@ -2683,7 +2928,7 @@
     },
     {
       "id": "pro",
-      "heading": "9. 免費版與 Pro",
+      "heading": "10. 免費版與 Pro",
       "blocks": [
         {
           "t": "p",
@@ -2693,7 +2938,7 @@
           "t": "ul",
           "items": [
             "<strong>免費版</strong>：匯入與整理所有操作合計每天最多 100 個。超過今天的剩餘數量時，可選擇「僅匯入今天剩餘的 N 個」。隔天重複相同操作即可繼續匯入。",
-            "<strong>Pro</strong>：無限制匯入，合併與刪除重複項目，儲存報告（PDF、CSV），「匯入剩餘部分」。"
+            "<strong>Pro</strong>：無限制匯入，合併與刪除重複項目，儲存報告（PDF、人物與文件分類、CSV），「匯入剩餘部分」。"
           ]
         },
         {
@@ -2704,7 +2949,7 @@
     },
     {
       "id": "settings",
-      "heading": "10. 設定",
+      "heading": "11. 設定",
       "blocks": [
         {
           "t": "ul",
@@ -2717,7 +2962,7 @@
     },
     {
       "id": "safety",
-      "heading": "11. 安全機制",
+      "heading": "12. 安全機制",
       "blocks": [
         {
           "t": "ul",
@@ -2735,7 +2980,7 @@
     },
     {
       "id": "trouble",
-      "heading": "12. 疑難排解",
+      "heading": "13. 疑難排解",
       "blocks": [
         {
           "t": "h3",

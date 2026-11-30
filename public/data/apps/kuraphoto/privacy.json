@@ -13,7 +13,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto（macOS・iOS・iPadOS アプリ）／ 制定日：2026年10月18日　最終更新日：2026年11月24日",
+          "text": "KuraPhoto（macOS・iOS・iPadOS アプリ）／ 制定日：2026年10月18日　最終更新日：2026年12月1日",
           "only": "ios"
         },
         {
@@ -29,7 +29,7 @@
           "t": "ul",
           "items": [
             "本アプリは、<strong>利用者の個人情報・写真・動画・利用状況を、当方のサーバーへ送信・収集しません</strong>。当方はそのようなサーバーを運用していません。",
-            "写真・動画の読み込み、整理、重複チェック、取り込み漏れチェックは、<strong>すべて利用者の <!--mac-only-->Mac<!--/mac-only--><!--ios-->機器（Mac・iPhone・iPad）<!--/ios--> の中だけで行います</strong>。",
+            "写真・動画の読み込み、整理、重複チェック、取り込み漏れチェック、種類ごとの仕分け（人物・書類の判定を含む）は、<strong>すべて利用者の <!--mac-only-->Mac<!--/mac-only--><!--ios-->機器（Mac・iPhone・iPad）<!--/ios--> の中だけで行います</strong>。",
             "広告、トラッキング、外部の解析サービスは使用していません。",
             "当方が受け取るのは、利用者が自分からお問い合わせのメールを送った場合の、その内容だけです（第 3 項）。"
           ]
@@ -187,7 +187,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto (macOS, iOS, and iPadOS app) / Effective: October 18, 2026 · Last updated: November 24, 2026",
+          "text": "KuraPhoto (macOS, iOS, and iPadOS app) / Effective: October 18, 2026 · Last updated: December 1, 2026",
           "only": "ios"
         },
         {
@@ -209,7 +209,7 @@
           "t": "ul",
           "items": [
             "The App <strong>does not send or collect your personal information, photos, videos, or usage data to any server of ours</strong>. We do not operate any such server.",
-            "Reading, organizing, duplicate checking, and missing-files checking of photos and videos <strong>all happen only on your Mac</strong>.",
+            "Reading, organizing, duplicate checking, missing-files checking, and sorting by type (including recognizing people and documents) of photos and videos <strong>all happen only on your Mac</strong>.",
             "We use no advertising, tracking, or third-party analytics.",
             "The only information we receive is the content of emails you choose to send us (Section 3).",
             "<!--ios-->In the iPhone and iPad app, too, everything happens only on your device and in the export destination you choose.<!--/ios-->"
@@ -377,7 +377,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto (App für macOS, iOS und iPadOS) / Gültig ab: 18. Oktober 2026 · Zuletzt aktualisiert: 24. November 2026",
+          "text": "KuraPhoto (App für macOS, iOS und iPadOS) / Gültig ab: 18. Oktober 2026 · Zuletzt aktualisiert: 1. Dezember 2026",
           "only": "ios"
         },
         {
@@ -399,7 +399,7 @@
           "t": "ul",
           "items": [
             "Die App <strong>sendet oder erhebt keine personenbezogenen Daten, Fotos, Videos oder Nutzungsdaten an bzw. auf unseren Servern</strong>. Wir betreiben keine solchen Server.",
-            "Lesen, Ordnen, Duplikatprüfung und Vollständigkeitsprüfung von Fotos und Videos <strong>erfolgen ausschließlich auf Ihrem Mac</strong>.",
+            "Lesen, Ordnen, Duplikatprüfung, Vollständigkeitsprüfung und Sortieren nach Art (einschließlich Erkennen von Personen und Dokumenten) von Fotos und Videos <strong>erfolgen ausschließlich auf Ihrem Mac</strong>.",
             "Wir verwenden keine Werbung, kein Tracking und keine Analysedienste Dritter.",
             "Wir erhalten nur den Inhalt von E-Mails, die Sie uns selbst senden (Abschnitt 3).",
             "<!--ios-->Auch in der App für iPhone und iPad geschieht alles nur auf Ihrem Gerät und am von Ihnen gewählten Exportziel.<!--/ios-->"
@@ -567,7 +567,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto (app macOS, iOS et iPadOS) / En vigueur le 18 octobre 2026 · Mise à jour : 24 novembre 2026",
+          "text": "KuraPhoto (app macOS, iOS et iPadOS) / En vigueur le 18 octobre 2026 · Mise à jour : 1er décembre 2026",
           "only": "ios"
         },
         {
@@ -589,7 +589,7 @@
           "t": "ul",
           "items": [
             "L’App <strong>n’envoie ni ne collecte vos informations personnelles, photos, vidéos ou données d’utilisation sur nos serveurs</strong>. Nous n’exploitons aucun serveur de ce type.",
-            "La lecture, l’organisation, la vérification des doublons et la vérification des fichiers manquants <strong>se font uniquement sur votre Mac</strong>.",
+            "La lecture, l’organisation, la vérification des doublons, la vérification des fichiers manquants et le tri par type (y compris la reconnaissance des personnes et documents) <strong>se font uniquement sur votre Mac</strong>.",
             "Nous n’utilisons ni publicité, ni suivi, ni outil d’analyse tiers.",
             "Les seules informations que nous recevons sont le contenu des e-mails que vous choisissez de nous envoyer (section 3).",
             "<!--ios-->Dans l’app iPhone et iPad aussi, tout se passe uniquement sur votre appareil et dans la destination d’export que vous choisissez.<!--/ios-->"
@@ -757,7 +757,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto(macOS·iOS·iPadOS 앱) / 시행일: 2026년 10월 18일 · 최종 수정일: 2026년 11월 24일",
+          "text": "KuraPhoto(macOS·iOS·iPadOS 앱) / 시행일: 2026년 10월 18일 · 최종 수정일: 2026년 12월 1일",
           "only": "ios"
         },
         {
@@ -779,7 +779,7 @@
           "t": "ul",
           "items": [
             "본 앱은 <strong>이용자의 개인정보·사진·동영상·이용 현황을 당사 서버로 전송하거나 수집하지 않습니다</strong>. 당사는 그러한 서버를 운영하지 않습니다.",
-            "사진·동영상의 읽기, 정리, 중복 확인, 누락 확인은 <strong>모두 이용자의 Mac 안에서만 이루어집니다</strong>.",
+            "사진·동영상의 읽기, 정리, 중복 확인, 누락 확인, 종류별 분류(인물·서류 판정 포함)는 <strong>모두 이용자의 Mac 안에서만 이루어집니다</strong>.",
             "광고, 추적, 외부 분석 서비스를 사용하지 않습니다.",
             "당사가 받는 정보는 이용자가 직접 보낸 문의 이메일의 내용뿐입니다(제3항).",
             "<!--ios-->iPhone·iPad 앱에서도 모든 처리는 이용자의 기기와 이용자가 선택한 내보낼 위치 안에서만 이루어집니다.<!--/ios-->"
@@ -947,7 +947,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 11 月 24 日",
+          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 12 月 1 日",
           "only": "ios"
         },
         {
@@ -969,7 +969,7 @@
           "t": "ul",
           "items": [
             "本 App <strong>不会将用户的个人信息、照片、视频或使用情况发送或收集到我们的服务器</strong>。我们不运营此类服务器。",
-            "照片和视频的读取、整理、重复检查和遗漏检查<strong>全部仅在用户的 Mac 上进行</strong>。",
+            "照片和视频的读取、整理、重复检查、遗漏检查以及按类型分类（包括判断人物和文档）<strong>全部仅在用户的 Mac 上进行</strong>。",
             "我们不使用广告、追踪或第三方分析服务。",
             "我们收到的信息仅限于用户主动发送给我们的咨询邮件内容（第 3 条）。",
             "<!--ios-->iPhone 和 iPad 版同样只在您的设备和您选择的导出位置中进行所有处理。<!--/ios-->"
@@ -1137,7 +1137,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 11 月 24 日",
+          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 12 月 1 日",
           "only": "ios"
         },
         {
@@ -1159,7 +1159,7 @@
           "t": "ul",
           "items": [
             "本 App <strong>不會將使用者的個人資訊、照片、影片或使用情況傳送或蒐集到我們的伺服器</strong>。我們不營運此類伺服器。",
-            "照片和影片的讀取、整理、重複檢查和遺漏檢查<strong>全部僅在使用者的 Mac 上進行</strong>。",
+            "照片和影片的讀取、整理、重複檢查、遺漏檢查以及依類型分類（包括判斷人物和文件）<strong>全部僅在使用者的 Mac 上進行</strong>。",
             "我們不使用廣告、追蹤或第三方分析服務。",
             "我們收到的資訊僅限於使用者主動寄給我們的詢問郵件內容（第 3 條）。",
             "<!--ios-->iPhone 和 iPad 版同樣只在您的裝置和您選擇的匯出位置中進行所有處理。<!--/ios-->"
