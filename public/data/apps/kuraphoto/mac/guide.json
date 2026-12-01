@@ -213,14 +213,18 @@
           "t": "ul",
           "items": [
             "<strong>動画</strong>：「動画」フォルダへ。Live Photos の動画は写真と一緒にします。",
-            "<strong>スクリーンショット</strong>：スクリーンショット・画面収録を「スクリーンショット」フォルダへ。",
+            "<strong>スクリーンショット</strong>：「含める」（ほかの写真と同じ）・「別のフォルダに」（「スクリーンショット」フォルダへ）・「除く」（取り込まない）から選びます。",
             "<strong>書類</strong>（Pro）：レシート・資料・メモなどを写した写真を「書類」フォルダへ。迷うものは書類にしません。",
-            "<strong>人物</strong>（Pro）：人が写っている写真を「人物」、それ以外を「人物以外」へ。誰が写っているかは調べません。"
+            "<strong>人物</strong>（Pro）：顔や体（後ろ姿を含む）が写っている写真を「人物」、それ以外を「人物以外」へ。手や足だけの写真は「人物以外」です。誰が写っているかは調べません。"
           ]
         },
         {
           "t": "p",
           "text": "例（すべてにチェック、年 / 月）：人物 › 2026 › 2026-10、人物以外 › 2026 › 2026-10、動画 › …、スクリーンショット › …、書類 › …"
+        },
+        {
+          "t": "p",
+          "text": "終わったら（「試しに確認」でも）完了画面の「仕分けの結果を見る」で、種類ごとに写真で確かめられます。違うものは選んで「種類を変える」を押します。試しに確認では実行するときの種類が、実行した後は写真のある場所が変わります（同じ名前の Live Photos の動画・編集情報も一緒に移します）。書類・人物の仕分けは Pro の機能ですが、試しに確認までは無料で使えます。"
         },
         {
           "t": "point",
@@ -648,14 +652,18 @@
           "t": "ul",
           "items": [
             "<strong>Videos</strong>: into a “Videos” folder. Live Photos videos stay with their photo.",
-            "<strong>Screenshots</strong>: screenshots and screen recordings into a “Screenshots” folder.",
+            "<strong>Screenshots</strong>: choose “Include” (like other photos), “Separate Folder” (into a “Screenshots” folder) or “Exclude” (not imported).",
             "<strong>Documents</strong> (Pro): photos of receipts, papers and notes into a “Documents” folder. Unclear photos are not treated as documents.",
-            "<strong>People</strong> (Pro): photos with people into “People”, the rest into “Without People”. It does not identify who is in them."
+            "<strong>People</strong> (Pro): photos showing a face or body (including from behind) into “People”, the rest into “Without People”. Photos of only hands or feet go to “Without People”. It does not identify who is in them."
           ]
         },
         {
           "t": "p",
           "text": "Example (everything checked, Year / Month): People › 2026 › 2026-10, Without People › 2026 › 2026-10, Videos › …, Screenshots › …, Documents › …"
+        },
+        {
+          "t": "p",
+          "text": "When it finishes (including a Trial Run), “See Sorting Results” on the result screen shows the photos by type. Select any that are wrong and choose “Change Type”. After a Trial Run this changes the type used when you run it; after running, the photos are moved to that type’s folder (Live Photos videos and edit data with the same name move too). Sorting documents and people is a Pro feature, but it is free to try in a Trial Run."
         },
         {
           "t": "point",
@@ -1083,14 +1091,18 @@
           "t": "ul",
           "items": [
             "<strong>Videos</strong>: in den Ordner „Videos“. Videos von Live Photos bleiben beim Foto.",
-            "<strong>Bildschirmfotos</strong>: Bildschirmfotos und Bildschirmaufnahmen in den Ordner „Bildschirmfotos“.",
+            "<strong>Bildschirmfotos</strong>: „Einbeziehen“ (wie andere Fotos), „Eigener Ordner“ (in den Ordner „Bildschirmfotos“) oder „Ausschließen“ (nicht importiert).",
             "<strong>Dokumente</strong> (Pro): Fotos von Belegen, Unterlagen und Notizen in den Ordner „Dokumente“. Unklare Fotos gelten nicht als Dokumente.",
-            "<strong>Personen</strong> (Pro): Fotos mit Personen in „Personen“, der Rest in „Ohne Personen“. Es wird nicht erkannt, wer zu sehen ist."
+            "<strong>Personen</strong> (Pro): Fotos mit Gesicht oder Körper (auch von hinten) in „Personen“, der Rest in „Ohne Personen“. Fotos nur von Händen oder Füßen kommen in „Ohne Personen“. Es wird nicht erkannt, wer zu sehen ist."
           ]
         },
         {
           "t": "p",
           "text": "Beispiel (alles angehakt, Jahr / Monat): Personen › 2026 › 2026-10, Ohne Personen › 2026 › 2026-10, Videos › …, Bildschirmfotos › …, Dokumente › …"
+        },
+        {
+          "t": "p",
+          "text": "Nach dem Durchlauf (auch nach einem Probelauf) zeigt „Sortierergebnis ansehen“ die Fotos nach Art. Wählen Sie falsch einsortierte aus und klicken Sie auf „Art ändern“. Nach einem Probelauf ändert das die Art beim Ausführen; nach dem Ausführen werden die Fotos in den Ordner dieser Art verschoben (gleichnamige Live-Photos-Videos und Bearbeitungsdaten mit). Dokumente und Personen sortieren ist eine Pro-Funktion, im Probelauf aber kostenlos."
         },
         {
           "t": "point",
@@ -1518,14 +1530,18 @@
           "t": "ul",
           "items": [
             "<strong>Vidéos</strong> : dans un dossier « Vidéos ». Les vidéos des Live Photos restent avec leur photo.",
-            "<strong>Captures d’écran</strong> : captures et enregistrements d’écran dans un dossier « Captures d’écran ».",
+            "<strong>Captures d’écran</strong> : « Inclure » (comme les autres photos), « Dossier séparé » (dans un dossier « Captures d’écran ») ou « Exclure » (non importées).",
             "<strong>Documents</strong> (Pro) : photos de reçus, papiers et notes dans un dossier « Documents ». Les photos incertaines ne sont pas traitées comme documents.",
-            "<strong>Personnes</strong> (Pro) : photos avec des personnes dans « Personnes », les autres dans « Sans personnes ». Personne n’est identifié."
+            "<strong>Personnes</strong> (Pro) : photos montrant un visage ou un corps (y compris de dos) dans « Personnes », les autres dans « Sans personnes ». Les photos de mains ou de pieds seuls vont dans « Sans personnes ». Personne n’est identifié."
           ]
         },
         {
           "t": "p",
           "text": "Exemple (tout coché, année / mois) : Personnes › 2026 › 2026-10, Sans personnes › 2026 › 2026-10, Vidéos › …, Captures d’écran › …, Documents › …"
+        },
+        {
+          "t": "p",
+          "text": "À la fin (y compris après un essai), « Voir le résultat du tri » affiche les photos par type. Sélectionnez celles mal classées et choisissez « Changer de type ». Après un essai, cela change le type utilisé à l’exécution ; après l’exécution, les photos sont déplacées dans le dossier de ce type (vidéos Live Photos et données de modification du même nom incluses). Le tri des documents et personnes est une fonction Pro, gratuite en essai."
         },
         {
           "t": "point",
@@ -1953,14 +1969,18 @@
           "t": "ul",
           "items": [
             "<strong>동영상</strong>: ‘동영상’ 폴더로. Live Photos의 동영상은 사진과 함께 둡니다.",
-            "<strong>스크린샷</strong>: 스크린샷·화면 기록을 ‘스크린샷’ 폴더로.",
+            "<strong>스크린샷</strong>: ‘포함’(다른 사진과 같이)·‘별도 폴더’(‘스크린샷’ 폴더로)·‘제외’(가져오지 않음) 중에서 고릅니다.",
             "<strong>서류</strong>(Pro): 영수증·자료·메모 등을 찍은 사진을 ‘서류’ 폴더로. 애매한 사진은 서류로 보지 않습니다.",
-            "<strong>인물</strong>(Pro): 사람이 찍힌 사진은 ‘인물’, 그 외는 ‘인물 외’로. 누가 찍혔는지는 확인하지 않습니다."
+            "<strong>인물</strong>(Pro): 얼굴이나 몸(뒷모습 포함)이 찍힌 사진은 ‘인물’, 그 외는 ‘인물 외’로. 손이나 발만 찍힌 사진은 ‘인물 외’입니다. 누가 찍혔는지는 확인하지 않습니다."
           ]
         },
         {
           "t": "p",
           "text": "예(모두 체크, 연 / 월): 인물 › 2026 › 2026-10, 인물 외 › 2026 › 2026-10, 동영상 › …, 스크린샷 › …, 서류 › …"
+        },
+        {
+          "t": "p",
+          "text": "끝나면(시험 확인 포함) 완료 화면의 ‘분류 결과 보기’에서 종류별로 사진을 확인할 수 있습니다. 잘못된 사진을 골라 ‘종류 바꾸기’를 누르세요. 시험 확인에서는 실행할 때의 종류가, 실행한 뒤에는 사진이 있는 폴더가 바뀝니다(같은 이름의 Live Photos 동영상·편집 정보도 함께 옮깁니다). 서류·인물 분류는 Pro 기능이지만 시험 확인까지는 무료입니다."
         },
         {
           "t": "point",
@@ -2388,14 +2408,18 @@
           "t": "ul",
           "items": [
             "<strong>视频</strong>：放入“视频”文件夹。Live Photos 的视频与照片放在一起。",
-            "<strong>截屏</strong>：截屏和屏幕录制放入“截屏”文件夹。",
+            "<strong>截屏</strong>：可选择“包括”（与其他照片相同）、“单独文件夹”（放入“截屏”文件夹）或“排除”（不导入）。",
             "<strong>文档</strong>（Pro）：收据、资料、便条等照片放入“文档”文件夹。不确定的照片不会归为文档。",
-            "<strong>人物</strong>（Pro）：有人的照片放入“人物”，其余放入“无人物”。不会识别是谁。"
+            "<strong>人物</strong>（Pro）：拍到脸或身体（包括背影）的照片放入“人物”，其余放入“无人物”。只拍到手或脚的照片归入“无人物”。不会识别是谁。"
           ]
         },
         {
           "t": "p",
           "text": "示例（全部勾选，年 / 月）：人物 › 2026 › 2026-10、无人物 › 2026 › 2026-10、视频 › …、截屏 › …、文档 › …"
+        },
+        {
+          "t": "p",
+          "text": "完成后（包括试运行），可以在结果画面的“查看分类结果”中按类型用照片确认。选择分错的照片并点按“更改类型”。试运行时会更改执行时的类型，执行后则会把照片移到该类型的文件夹（同名的 Live Photos 视频和编辑信息也会一起移动）。按文档和人物分类是 Pro 功能，但试运行免费。"
         },
         {
           "t": "point",
@@ -2823,14 +2847,18 @@
           "t": "ul",
           "items": [
             "<strong>影片</strong>：放入「影片」資料夾。Live Photos 的影片與照片放在一起。",
-            "<strong>截圖</strong>：截圖和螢幕錄製放入「截圖」資料夾。",
+            "<strong>截圖</strong>：可選擇「包括」（與其他照片相同）、「單獨檔案夾」（放入「截圖」資料夾）或「排除」（不匯入）。",
             "<strong>文件</strong>（Pro）：收據、資料、便條等照片放入「文件」資料夾。不確定的照片不會歸為文件。",
-            "<strong>人物</strong>（Pro）：有人的照片放入「人物」，其餘放入「無人物」。不會辨識是誰。"
+            "<strong>人物</strong>（Pro）：拍到臉或身體（包括背影）的照片放入「人物」，其餘放入「無人物」。只拍到手或腳的照片歸入「無人物」。不會辨識是誰。"
           ]
         },
         {
           "t": "p",
           "text": "範例（全部勾選，年 / 月）：人物 › 2026 › 2026-10、無人物 › 2026 › 2026-10、影片 › …、截圖 › …、文件 › …"
+        },
+        {
+          "t": "p",
+          "text": "完成後（包括試行），可以在結果畫面的「查看分類結果」中依類型用照片確認。選擇分錯的照片並點按「更改類型」。試行時會更改執行時的類型，執行後則會把照片移到該類型的資料夾（同名的 Live Photos 影片和編輯資訊也會一起移動）。依文件和人物分類是 Pro 功能，但試行免費。"
         },
         {
           "t": "point",

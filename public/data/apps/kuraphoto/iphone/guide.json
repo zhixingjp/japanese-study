@@ -152,7 +152,8 @@
             "<strong>iOS 26 以降</strong>：書き出し中にほかのアプリに切り替えたり、画面を消したりしても続きます。進み具合はロック画面などに出ます。アプリの切り替え画面で KuraPhoto を上にはらって閉じると止まります。",
             "<strong>iOS 17・18</strong>：書き出しが終わるまで、KuraPhoto の画面を開いたままにしてください。",
             "途中で止まっても、もう一度「書き出す」を始めれば続きから書き出します。",
-            "終わると、内訳（新しく書き出した・とばした・エラー）と、書き出し先にそろっているかを自動で確かめた結果が出ます。"
+            "終わると、内訳（新しく書き出した・とばした・エラー）と、書き出し先にそろっているかを自動で確かめた結果が出ます。",
+            "書き出しが終わったら「仕分けの結果を見る」で、種類ごとに写真で確かめられます。違うものは選んで「種類を変える」で別の種類のフォルダへ移せます。"
           ]
         },
         {
@@ -518,7 +519,8 @@
             "<strong>iOS 26 and later</strong>: exporting continues when you switch to another app or turn off the screen. Progress appears on the Lock Screen and elsewhere. Swiping KuraPhoto away in the app switcher stops it.",
             "<strong>iOS 17 and 18</strong>: keep KuraPhoto open until the export finishes.",
             "If it stops, start “Export” again to continue where it left off.",
-            "When it finishes, you see a breakdown (newly exported, skipped, errors) and the result of an automatic check of the destination."
+            "When it finishes, you see a breakdown (newly exported, skipped, errors) and the result of an automatic check of the destination.",
+            "After exporting, “See Sorting Results” shows the photos by type; select any that are wrong and use “Change Type” to move them to another type’s folder."
           ]
         },
         {
@@ -884,7 +886,8 @@
             "<strong>Ab iOS 26</strong>: Der Export läuft weiter, wenn Sie zu einer anderen App wechseln oder den Bildschirm ausschalten. Der Fortschritt erscheint u. a. auf dem Sperrbildschirm. Wenn Sie KuraPhoto im App-Umschalter nach oben wischen, wird er beendet.",
             "<strong>iOS 17 und 18</strong>: Lassen Sie KuraPhoto geöffnet, bis der Export fertig ist.",
             "Wurde der Export unterbrochen, starten Sie „Exportieren“ erneut – er wird fortgesetzt.",
-            "Am Ende sehen Sie eine Übersicht (neu exportiert, übersprungen, Fehler) und das Ergebnis einer automatischen Prüfung des Ziels."
+            "Am Ende sehen Sie eine Übersicht (neu exportiert, übersprungen, Fehler) und das Ergebnis einer automatischen Prüfung des Ziels.",
+            "Nach dem Export zeigt „Sortierergebnis ansehen“ die Fotos nach Art; falsch einsortierte können Sie mit „Art ändern“ in einen anderen Ordner verschieben."
           ]
         },
         {
@@ -1250,7 +1253,8 @@
             "<strong>iOS 26 et ultérieur</strong> : l’export continue si vous passez à une autre app ou éteignez l’écran. La progression s’affiche notamment sur l’écran verrouillé. Balayer KuraPhoto vers le haut dans le sélecteur d’apps l’arrête.",
             "<strong>iOS 17 et 18</strong> : gardez KuraPhoto ouvert jusqu’à la fin de l’export.",
             "S’il s’arrête, relancez « Exporter » pour reprendre là où il s’était arrêté.",
-            "À la fin, vous voyez un récapitulatif (nouveaux, ignorés, erreurs) et le résultat d’une vérification automatique de la destination."
+            "À la fin, vous voyez un récapitulatif (nouveaux, ignorés, erreurs) et le résultat d’une vérification automatique de la destination.",
+            "Après l’export, « Voir le résultat du tri » affiche les photos par type ; déplacez celles mal classées avec « Changer de type »."
           ]
         },
         {
@@ -1616,7 +1620,8 @@
             "<strong>iOS 26 이상</strong>: 내보내는 중에 다른 앱으로 전환하거나 화면을 꺼도 계속됩니다. 진행 상황은 잠금 화면 등에 표시됩니다. 앱 전환기에서 KuraPhoto를 위로 쓸어 닫으면 멈춥니다.",
             "<strong>iOS 17·18</strong>: 내보내기가 끝날 때까지 KuraPhoto 화면을 열어 두세요.",
             "도중에 멈춰도 ‘내보내기’를 다시 시작하면 이어서 내보냅니다.",
-            "끝나면 내역(새로 내보냄·건너뜀·오류)과 내보낼 위치를 자동으로 확인한 결과가 표시됩니다."
+            "끝나면 내역(새로 내보냄·건너뜀·오류)과 내보낼 위치를 자동으로 확인한 결과가 표시됩니다.",
+            "내보낸 뒤 ‘분류 결과 보기’에서 종류별로 사진을 확인하고, 잘못된 사진은 ‘종류 바꾸기’로 다른 종류의 폴더로 옮길 수 있습니다."
           ]
         },
         {
@@ -1982,7 +1987,8 @@
             "<strong>iOS 26 及更高版本</strong>：导出时切换到其他 App 或关闭屏幕，导出仍会继续。进度会显示在锁定屏幕等位置。在 App 切换器中将 KuraPhoto 向上轻扫关闭会停止导出。",
             "<strong>iOS 17 和 18</strong>：在导出完成前，请保持 KuraPhoto 画面打开。",
             "中途停止时，再次开始“导出”即可继续。",
-            "完成后，会显示明细（新导出、跳过、错误）以及自动检查导出位置的结果。"
+            "完成后，会显示明细（新导出、跳过、错误）以及自动检查导出位置的结果。",
+            "导出后可以在“查看分类结果”中按类型用照片确认，分错的照片可用“更改类型”移到其他类型的文件夹。"
           ]
         },
         {
@@ -2348,7 +2354,8 @@
             "<strong>iOS 26 及更高版本</strong>：匯出時切換到其他 App 或關閉螢幕，匯出仍會繼續。進度會顯示在鎖定畫面等位置。在 App 切換器中將 KuraPhoto 向上滑動關閉會停止匯出。",
             "<strong>iOS 17 和 18</strong>：在匯出完成前，請保持 KuraPhoto 畫面打開。",
             "中途停止時，再次開始「匯出」即可繼續。",
-            "完成後，會顯示明細（新匯出、略過、錯誤）以及自動檢查匯出位置的結果。"
+            "完成後，會顯示明細（新匯出、略過、錯誤）以及自動檢查匯出位置的結果。",
+            "匯出後可以在「查看分類結果」中依類型用照片確認，分錯的照片可用「更改類型」移到其他類型的資料夾。"
           ]
         },
         {
