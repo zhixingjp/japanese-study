@@ -299,8 +299,11 @@ const jsonLd = {
   {!alternates && langSuggestEligible && <link rel="alternate" hreflang="x-default" href={`${siteUrl}/ja${Astro.url.pathname.replace(/^\/(zh-TW|zh|en|vi|ko|ja)(?=\/|$)/, '') || '/'}`} />}
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <!-- ロゴ（KW、2026-11-28）：ファビコンとホーム画面のアイコン -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
   <!-- CSS -->
   <link rel="stylesheet" href="/css/base.css">
@@ -363,7 +366,8 @@ const jsonLd = {
     <div class="header-bar">
       <div class="wordmark">
         <div class="wordmark">
-          <a id="homeLink" href={homeUrl} style="text-decoration:none;color:inherit;">
+          <a id="homeLink" href={homeUrl} style="text-decoration:none;color:inherit;display:inline-flex;align-items:center;gap:8px;">
+            <img class="wordmark-logo" src="/img/brand/kw-mark-96.png" width="28" height="28" alt="" aria-hidden="true">
             <span id="siteTitle">Kurawise</span>
           </a>
         <div class="wordmark-dot"></div>
@@ -419,6 +423,7 @@ const jsonLd = {
 
   <!-- Footer -->
   <footer id="siteFooter" style="max-width:640px;margin:0 auto;padding:24px 20px 100px;text-align:center;border-top:1px solid rgba(0,0,0,.06);margin-top:40px;">
+    <a href={homeUrl} style="display:block;width:96px;margin:0 auto 14px;" aria-label="Kurawise"><img src="/img/brand/kw-logo-full.webp" width="96" height="95" alt="Kurawise" loading="lazy" style="display:block;width:96px;height:auto;border-radius:12px;"></a>
     <a id="footerAboutLink" href={aboutUrl} style="font-size:13px;color:var(--muted,#888);text-decoration:none;">{footerLabels[lang] || footerLabels.zh}</a>
     <span style="font-size:13px;color:var(--muted,#888);margin:0 8px;" aria-hidden="true">｜</span>
     <a id="footerPrivacyLink" href="/privacy/" style="font-size:13px;color:var(--muted,#888);text-decoration:none;">{footerPrivacyLabels[lang] || footerPrivacyLabels.zh}</a>
