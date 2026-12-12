@@ -140,7 +140,7 @@
           "items": [
             "<strong>書き出し先</strong>：「書き出し先のフォルダを選ぶ」で、SSD などのフォルダを選びます。",
             "<strong>何を書き出すか</strong>：「まだ書き出していないものすべて」（おすすめ）、「期間を選ぶ」、「アルバムを選ぶ」から選びます。「両方｜写真だけ｜動画だけ」も選べます。",
-            "<strong>フォルダの分け方</strong>：年 / 月（おすすめ）、年 / 月 / 日、撮影場所の地名付き、撮影地ごと（国 / 都道府県 / 市区町村）、アルバム名から選びます。",
+            "<strong>フォルダの分け方</strong>：年 / 月（おすすめ）、年 / 月 / 日、撮影場所の地名付き、撮影地ごと（国 / 都道府県 / 市区町村）、アルバム名から選びます。「種類で分ける」で、動画・書類・人物（人物／人物以外）をそれぞれのフォルダに分けることもできます（書類・人物は Pro。写真の中身は iPhone の中だけで判定し、外部には送りません）。",
             "<strong>確認</strong>：件数・大きさ・書き出し先の空き・とばす件数を確かめて、「書き出しを始める」を押します。"
           ]
         },
@@ -152,7 +152,8 @@
             "<strong>iOS 26 以降</strong>：書き出し中にほかのアプリに切り替えたり、画面を消したりしても続きます。進み具合はロック画面などに出ます。アプリの切り替え画面で KuraPhoto を上にはらって閉じると止まります。",
             "<strong>iOS 17・18</strong>：書き出しが終わるまで、KuraPhoto の画面を開いたままにしてください。",
             "途中で止まっても、もう一度「書き出す」を始めれば続きから書き出します。",
-            "終わると、内訳（新しく書き出した・とばした・エラー）と、書き出し先にそろっているかを自動で確かめた結果が出ます。"
+            "終わると、内訳（新しく書き出した・とばした・エラー）と、書き出し先にそろっているかを自動で確かめた結果が出ます。",
+            "書き出しが終わったら「仕分けの結果を見る」で、種類ごとに写真で確かめられます。違うものは選んで「種類を変える」で別の種類のフォルダへ移せます。"
           ]
         },
         {
@@ -306,6 +307,11 @@
             ],
             [
               "HEIC を JPEG に変換・結果の保存（PDF・CSV）",
+              "—",
+              "○"
+            ],
+            [
+              "人物・書類の仕分け",
               "—",
               "○"
             ]
@@ -501,7 +507,7 @@
           "items": [
             "<strong>Destination</strong>: tap “Choose Export Folder” and pick a folder on your SSD or elsewhere.",
             "<strong>What to export</strong>: everything not yet exported (recommended), a date range, or albums. You can also choose Both, Photos Only, or Videos Only.",
-            "<strong>Folder layout</strong>: Year / Month (recommended), Year / Month / Day, with place names, by place (Country / State / City), or by album.",
+            "<strong>Folder layout</strong>: Year / Month (recommended), Year / Month / Day, with place names, by place (Country / State / City), or by album. “Sort by type” can also put videos, documents and people (People / Without People) into their own folders (documents and people are Pro; photos are analyzed on your iPhone only, nothing is sent anywhere).",
             "<strong>Review</strong>: check the count, size, free space at the destination, and items to skip, then tap “Start Export”."
           ]
         },
@@ -513,7 +519,8 @@
             "<strong>iOS 26 and later</strong>: exporting continues when you switch to another app or turn off the screen. Progress appears on the Lock Screen and elsewhere. Swiping KuraPhoto away in the app switcher stops it.",
             "<strong>iOS 17 and 18</strong>: keep KuraPhoto open until the export finishes.",
             "If it stops, start “Export” again to continue where it left off.",
-            "When it finishes, you see a breakdown (newly exported, skipped, errors) and the result of an automatic check of the destination."
+            "When it finishes, you see a breakdown (newly exported, skipped, errors) and the result of an automatic check of the destination.",
+            "After exporting, “See Sorting Results” shows the photos by type; select any that are wrong and use “Change Type” to move them to another type’s folder."
           ]
         },
         {
@@ -667,6 +674,11 @@
             ],
             [
               "HEIC to JPEG, saving results (PDF, CSV)",
+              "—",
+              "✓"
+            ],
+            [
+              "Sorting people and documents",
               "—",
               "✓"
             ]
@@ -862,7 +874,7 @@
           "items": [
             "<strong>Exportziel</strong>: Tippen Sie auf „Exportordner wählen“ und wählen Sie einen Ordner, z. B. auf Ihrer SSD.",
             "<strong>Was exportiert wird</strong>: „Alles noch nicht Exportierte“ (empfohlen), „Zeitraum wählen“ oder „Alben auswählen“. Außerdem „Beide“, „Nur Fotos“ oder „Nur Videos“.",
-            "<strong>Ordnerstruktur</strong>: Jahr / Monat (empfohlen), Jahr / Monat / Tag, mit Ortsnamen, nach Aufnahmeort (Land / Region / Stadt) oder nach Album.",
+            "<strong>Ordnerstruktur</strong>: Jahr / Monat (empfohlen), Jahr / Monat / Tag, mit Ortsnamen, nach Aufnahmeort (Land / Region / Stadt) oder nach Album. Mit „Nach Art sortieren“ kommen Videos, Dokumente und Personen (Personen / Ohne Personen) auch in eigene Ordner (Dokumente und Personen mit Pro; Erkennung nur auf dem iPhone, nichts wird gesendet).",
             "<strong>Übersicht</strong>: Anzahl, Größe, freien Speicher am Ziel und zu überspringende Objekte prüfen, dann auf „Export starten“ tippen."
           ]
         },
@@ -874,7 +886,8 @@
             "<strong>Ab iOS 26</strong>: Der Export läuft weiter, wenn Sie zu einer anderen App wechseln oder den Bildschirm ausschalten. Der Fortschritt erscheint u. a. auf dem Sperrbildschirm. Wenn Sie KuraPhoto im App-Umschalter nach oben wischen, wird er beendet.",
             "<strong>iOS 17 und 18</strong>: Lassen Sie KuraPhoto geöffnet, bis der Export fertig ist.",
             "Wurde der Export unterbrochen, starten Sie „Exportieren“ erneut – er wird fortgesetzt.",
-            "Am Ende sehen Sie eine Übersicht (neu exportiert, übersprungen, Fehler) und das Ergebnis einer automatischen Prüfung des Ziels."
+            "Am Ende sehen Sie eine Übersicht (neu exportiert, übersprungen, Fehler) und das Ergebnis einer automatischen Prüfung des Ziels.",
+            "Nach dem Export zeigt „Sortierergebnis ansehen“ die Fotos nach Art; falsch einsortierte können Sie mit „Art ändern“ in einen anderen Ordner verschieben."
           ]
         },
         {
@@ -1028,6 +1041,11 @@
             ],
             [
               "HEIC in JPEG, Ergebnisse sichern (PDF, CSV)",
+              "—",
+              "✓"
+            ],
+            [
+              "Sortieren nach Personen und Dokumenten",
               "—",
               "✓"
             ]
@@ -1223,7 +1241,7 @@
           "items": [
             "<strong>Destination</strong> : touchez « Choisir le dossier d’export » et choisissez un dossier, par exemple sur votre SSD.",
             "<strong>Que exporter</strong> : « Tout ce qui n’a pas encore été exporté » (recommandé), « Choisir une période » ou « Choisir des albums ». Vous pouvez aussi choisir « Les deux », « Photos uniquement » ou « Vidéos uniquement ».",
-            "<strong>Organisation des dossiers</strong> : Année / Mois (recommandé), Année / Mois / Jour, avec noms de lieux, par lieu (Pays / Région / Ville) ou par album.",
+            "<strong>Organisation des dossiers</strong> : Année / Mois (recommandé), Année / Mois / Jour, avec noms de lieux, par lieu (Pays / Région / Ville) ou par album. « Trier par type » peut aussi placer vidéos, documents et personnes (Personnes / Sans personnes) dans leurs propres dossiers (documents et personnes avec Pro ; analyse uniquement sur l’iPhone, rien n’est envoyé).",
             "<strong>Récapitulatif</strong> : vérifiez le nombre, la taille, l’espace libre dans la destination et les éléments ignorés, puis touchez « Démarrer l’export »."
           ]
         },
@@ -1235,7 +1253,8 @@
             "<strong>iOS 26 et ultérieur</strong> : l’export continue si vous passez à une autre app ou éteignez l’écran. La progression s’affiche notamment sur l’écran verrouillé. Balayer KuraPhoto vers le haut dans le sélecteur d’apps l’arrête.",
             "<strong>iOS 17 et 18</strong> : gardez KuraPhoto ouvert jusqu’à la fin de l’export.",
             "S’il s’arrête, relancez « Exporter » pour reprendre là où il s’était arrêté.",
-            "À la fin, vous voyez un récapitulatif (nouveaux, ignorés, erreurs) et le résultat d’une vérification automatique de la destination."
+            "À la fin, vous voyez un récapitulatif (nouveaux, ignorés, erreurs) et le résultat d’une vérification automatique de la destination.",
+            "Après l’export, « Voir le résultat du tri » affiche les photos par type ; déplacez celles mal classées avec « Changer de type »."
           ]
         },
         {
@@ -1389,6 +1408,11 @@
             ],
             [
               "HEIC en JPEG, enregistrement des résultats (PDF, CSV)",
+              "—",
+              "✓"
+            ],
+            [
+              "Tri des personnes et documents",
               "—",
               "✓"
             ]
@@ -1584,7 +1608,7 @@
           "items": [
             "<strong>내보낼 위치</strong>: ‘내보낼 폴더 선택’에서 SSD 등의 폴더를 고릅니다.",
             "<strong>무엇을 내보낼지</strong>: ‘아직 내보내지 않은 항목 모두’(권장), ‘기간 선택’, ‘앨범 선택’ 중에서 고릅니다. ‘둘 다｜사진만｜동영상만’도 고를 수 있습니다.",
-            "<strong>폴더 나누기</strong>: 연 / 월(권장), 연 / 월 / 일, 촬영 장소의 지명 포함, 촬영지별(국가 / 시도 / 시군구), 앨범별 중에서 고릅니다.",
+            "<strong>폴더 나누기</strong>: 연 / 월(권장), 연 / 월 / 일, 촬영 장소의 지명 포함, 촬영지별(국가 / 시도 / 시군구), 앨범별 중에서 고릅니다. ‘종류별로 나누기’로 동영상·서류·인물(인물 / 인물 외)을 각각의 폴더로 나눌 수도 있습니다(서류·인물은 Pro. 사진 내용은 iPhone 안에서만 판정하며 외부로 보내지 않음).",
             "<strong>검토</strong>: 개수·크기·내보낼 위치의 여유 공간·건너뛸 개수를 확인하고 ‘내보내기 시작’을 누릅니다."
           ]
         },
@@ -1596,7 +1620,8 @@
             "<strong>iOS 26 이상</strong>: 내보내는 중에 다른 앱으로 전환하거나 화면을 꺼도 계속됩니다. 진행 상황은 잠금 화면 등에 표시됩니다. 앱 전환기에서 KuraPhoto를 위로 쓸어 닫으면 멈춥니다.",
             "<strong>iOS 17·18</strong>: 내보내기가 끝날 때까지 KuraPhoto 화면을 열어 두세요.",
             "도중에 멈춰도 ‘내보내기’를 다시 시작하면 이어서 내보냅니다.",
-            "끝나면 내역(새로 내보냄·건너뜀·오류)과 내보낼 위치를 자동으로 확인한 결과가 표시됩니다."
+            "끝나면 내역(새로 내보냄·건너뜀·오류)과 내보낼 위치를 자동으로 확인한 결과가 표시됩니다.",
+            "내보낸 뒤 ‘분류 결과 보기’에서 종류별로 사진을 확인하고, 잘못된 사진은 ‘종류 바꾸기’로 다른 종류의 폴더로 옮길 수 있습니다."
           ]
         },
         {
@@ -1750,6 +1775,11 @@
             ],
             [
               "HEIC를 JPEG로 변환·결과 저장(PDF·CSV)",
+              "—",
+              "○"
+            ],
+            [
+              "인물·서류 분류",
               "—",
               "○"
             ]
@@ -1945,7 +1975,7 @@
           "items": [
             "<strong>导出位置</strong>：点按“选择导出文件夹”，选择 SSD 等中的文件夹。",
             "<strong>导出什么</strong>：从“所有尚未导出的项目”（推荐）、“选择期间”、“选择相簿”中选择。也可以选择“两者｜仅照片｜仅视频”。",
-            "<strong>文件夹划分</strong>：年 / 月（推荐）、年 / 月 / 日、加拍摄地点、按拍摄地（国家 / 省 / 市）、按相簿。",
+            "<strong>文件夹划分</strong>：年 / 月（推荐）、年 / 月 / 日、加拍摄地点、按拍摄地（国家 / 省 / 市）、按相簿。也可以用“按类型分类”把视频、文档和人物（人物 / 无人物）分到各自的文件夹（文档和人物需 Pro；照片内容仅在 iPhone 上判断，不会发送到外部）。",
             "<strong>确认</strong>：确认数量、大小、导出位置的可用空间和将跳过的数量，然后点按“开始导出”。"
           ]
         },
@@ -1957,7 +1987,8 @@
             "<strong>iOS 26 及更高版本</strong>：导出时切换到其他 App 或关闭屏幕，导出仍会继续。进度会显示在锁定屏幕等位置。在 App 切换器中将 KuraPhoto 向上轻扫关闭会停止导出。",
             "<strong>iOS 17 和 18</strong>：在导出完成前，请保持 KuraPhoto 画面打开。",
             "中途停止时，再次开始“导出”即可继续。",
-            "完成后，会显示明细（新导出、跳过、错误）以及自动检查导出位置的结果。"
+            "完成后，会显示明细（新导出、跳过、错误）以及自动检查导出位置的结果。",
+            "导出后可以在“查看分类结果”中按类型用照片确认，分错的照片可用“更改类型”移到其他类型的文件夹。"
           ]
         },
         {
@@ -2111,6 +2142,11 @@
             ],
             [
               "HEIC 转 JPEG、保存结果（PDF、CSV）",
+              "—",
+              "○"
+            ],
+            [
+              "人物与文档分类",
               "—",
               "○"
             ]
@@ -2306,7 +2342,7 @@
           "items": [
             "<strong>匯出位置</strong>：點一下「選擇匯出資料夾」，選擇 SSD 等中的資料夾。",
             "<strong>匯出什麼</strong>：從「所有尚未匯出的項目」（推薦）、「選擇期間」、「選擇相簿」中選擇。也可以選擇「兩者｜僅照片｜僅影片」。",
-            "<strong>資料夾劃分</strong>：年 / 月（推薦）、年 / 月 / 日、加拍攝地點、依拍攝地（國家 / 省縣 / 市區）、按相簿。",
+            "<strong>資料夾劃分</strong>：年 / 月（推薦）、年 / 月 / 日、加拍攝地點、依拍攝地（國家 / 省縣 / 市區）、按相簿。也可以用「依類型分類」把影片、文件和人物（人物 / 無人物）分到各自的資料夾（文件和人物需 Pro；照片內容僅在 iPhone 上判斷，不會傳送到外部）。",
             "<strong>確認</strong>：確認數量、大小、匯出位置的可用空間和將略過的數量，然後點一下「開始匯出」。"
           ]
         },
@@ -2318,7 +2354,8 @@
             "<strong>iOS 26 及更高版本</strong>：匯出時切換到其他 App 或關閉螢幕，匯出仍會繼續。進度會顯示在鎖定畫面等位置。在 App 切換器中將 KuraPhoto 向上滑動關閉會停止匯出。",
             "<strong>iOS 17 和 18</strong>：在匯出完成前，請保持 KuraPhoto 畫面打開。",
             "中途停止時，再次開始「匯出」即可繼續。",
-            "完成後，會顯示明細（新匯出、略過、錯誤）以及自動檢查匯出位置的結果。"
+            "完成後，會顯示明細（新匯出、略過、錯誤）以及自動檢查匯出位置的結果。",
+            "匯出後可以在「查看分類結果」中依類型用照片確認，分錯的照片可用「更改類型」移到其他類型的資料夾。"
           ]
         },
         {
@@ -2472,6 +2509,11 @@
             ],
             [
               "HEIC 轉 JPEG、儲存結果（PDF、CSV）",
+              "—",
+              "○"
+            ],
+            [
+              "人物與文件分類",
               "—",
               "○"
             ]
